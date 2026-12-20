@@ -1,0 +1,2 @@
+<?php echo $__env->make('errors.status', ['heading' => 'Страница не найдена', 'detail' => 'Возможно, товар уже удалён из каталога.'], \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
+<?php /**PATH C:\OSPanel\domains\chudo-obuv\resources\views/errors/404.blade.php ENDPATH**/ ?>

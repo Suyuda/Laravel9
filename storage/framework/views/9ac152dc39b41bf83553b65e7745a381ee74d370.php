@@ -1,0 +1,2 @@
+<?php echo $__env->make('errors.status', ['heading' => 'Ошибка приложения', 'detail' => 'Проверьте подключение к базе и журнал Laravel.'], \Illuminate\Support\Arr::except(get_defined_vars(), ['__data', '__path']))->render(); ?>
+<?php /**PATH C:\OSPanel\domains\chudo-obuv\resources\views/errors/500.blade.php ENDPATH**/ ?>
